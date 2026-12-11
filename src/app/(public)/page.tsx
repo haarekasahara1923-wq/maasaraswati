@@ -81,13 +81,15 @@ export default function Home() {
               alignItems: "center",
             }}
           >
-            <span>Maa Saraswati</span>
+            <span style={{ whiteSpace: "nowrap", fontSize: "clamp(2rem, 6vw, 4.2rem)" }}>
+              Maa Saraswati
+            </span>
             <span
               style={{
-                fontSize: "0.45em",
+                fontSize: "clamp(1.1rem, 3vw, 2.1rem)",
                 letterSpacing: "4px",
                 fontWeight: 600,
-                marginTop: "5px",
+                marginTop: "6px",
               }}
             >
               Gyan Mandir

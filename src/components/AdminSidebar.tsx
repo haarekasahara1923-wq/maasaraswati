@@ -43,11 +43,46 @@ export default function AdminSidebar({ logoUrl }: { logoUrl?: string }) {
 
       <aside className={`${styles.sidebar} ${mobileOpen ? styles.open : ''}`}>
         <div className={styles.header}>
-          <img 
-            src={logoUrl || "/images/logo.jpg"} 
-            alt="Logo" 
-            style={{ width: '160px', height: '58px', borderRadius: '8px', objectFit: 'contain', background: '#FFFF00', margin: '0 auto', display: 'block' }}
-          />
+          <div style={{ display: "flex", alignItems: "center", gap: "10px", justifyContent: "center" }}>
+            {logoUrl ? (
+              <img
+                src={logoUrl}
+                alt="Maa Saraswati Gyan Mandir Logo"
+                style={{
+                  width: "52px",
+                  height: "52px",
+                  borderRadius: "50%",
+                  objectFit: "cover",
+                  border: "2px solid #FFD700",
+                  flexShrink: 0,
+                }}
+              />
+            ) : (
+              <div
+                style={{
+                  width: "48px",
+                  height: "48px",
+                  borderRadius: "50%",
+                  background: "linear-gradient(135deg, #FFFF00, #FF0033)",
+                  color: "#000",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  fontWeight: 800,
+                  fontSize: "0.85rem",
+                  border: "2px solid #FFD700",
+                  flexShrink: 0,
+                }}
+              >
+                MSGM
+              </div>
+            )}
+            <div style={{ textAlign: "left", lineHeight: 1.2 }}>
+              <div style={{ color: "#FFD700", fontWeight: 800, fontSize: "0.95rem" }}>
+                Maa Saraswati Gyan Mandir
+              </div>
+            </div>
+          </div>
           <h2>Admin Panel</h2>
         </div>
 

@@ -28,7 +28,7 @@ export default function Footer({
             style={{
               display: "flex",
               alignItems: "center",
-              gap: "15px",
+              gap: "14px",
               marginBottom: "15px",
             }}
           >
@@ -37,51 +37,42 @@ export default function Footer({
                 src={logoUrl}
                 alt={`${schoolName} Logo`}
                 style={{
-                  width: "180px",
-                  height: "68px",
-                  borderRadius: "8px",
-                  objectFit: "contain",
+                  width: "64px",
+                  height: "64px",
+                  borderRadius: "50%",
+                  objectFit: "cover",
+                  border: "2px solid #FFD700",
+                  flexShrink: 0,
                 }}
               />
             ) : (
               <div
                 style={{
+                  width: "56px",
+                  height: "56px",
+                  borderRadius: "50%",
+                  background: "linear-gradient(135deg, #FFFF00, #FF0033)",
+                  color: "#000",
                   display: "flex",
                   alignItems: "center",
-                  gap: "10px",
-                  padding: "8px 14px",
-                  borderRadius: "10px",
-                  border: "1.5px dashed rgba(255, 255, 255, 0.45)",
-                  background: "rgba(255, 255, 255, 0.08)",
+                  justifyContent: "center",
+                  fontWeight: 800,
+                  fontSize: "1rem",
+                  border: "2px solid #FFD700",
+                  flexShrink: 0,
                 }}
               >
-                <div
-                  style={{
-                    width: "44px",
-                    height: "44px",
-                    borderRadius: "50%",
-                    background: "linear-gradient(135deg, #FFFF00, #FF0033)",
-                    color: "#000",
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    fontWeight: 800,
-                    fontSize: "0.95rem",
-                    flexShrink: 0,
-                  }}
-                >
-                  MSGM
-                </div>
-                <div style={{ lineHeight: 1.2 }}>
-                  <div style={{ fontWeight: 800, fontSize: "1rem", color: "#fff" }}>
-                    {schoolName}
-                  </div>
-                  <div style={{ fontSize: "0.75rem", color: "#ddd" }}>
-                    Logo Placeholder • {SCHOOL_CONFIG.classes}
-                  </div>
-                </div>
+                MSGM
               </div>
             )}
+            <div style={{ lineHeight: 1.25 }}>
+              <div style={{ fontWeight: 800, fontSize: "1.15rem", color: "#FFD700" }}>
+                {schoolName}
+              </div>
+              <div style={{ fontSize: "0.78rem", color: "#ddd" }}>
+                {SCHOOL_CONFIG.classes} • Shivpuri (MP)
+              </div>
+            </div>
           </div>
           <p className={styles.footerText}>{tagline}</p>
           <p className={styles.footerText} style={{ marginTop: "8px" }}>

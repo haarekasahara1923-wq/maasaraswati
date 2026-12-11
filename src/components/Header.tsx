@@ -31,33 +31,25 @@ export default function Header({
   return (
     <header className={styles.header}>
       <Link href="/" className={styles.logoContainer} onClick={closeMenu}>
-        {logoUrl ? (
-          <img
-            src={logoUrl}
-            alt={`${schoolName} Logo`}
-            style={{
-              width: "170px",
-              height: "64px",
-              borderRadius: "8px",
-              objectFit: "contain",
-            }}
-          />
-        ) : (
-          <div
-            style={{
-              display: "flex",
-              alignItems: "center",
-              gap: "10px",
-              padding: "6px 12px",
-              borderRadius: "10px",
-              border: "1.5px dashed rgba(26, 35, 126, 0.35)",
-              background: "rgba(255, 253, 249, 0.9)",
-            }}
-          >
+        <div style={{ display: "flex", alignItems: "center", gap: "12px" }}>
+          {logoUrl ? (
+            <img
+              src={logoUrl}
+              alt={`${schoolName} Logo`}
+              style={{
+                width: "56px",
+                height: "56px",
+                borderRadius: "50%",
+                objectFit: "cover",
+                border: "2px solid #FFD700",
+                flexShrink: 0,
+              }}
+            />
+          ) : (
             <div
               style={{
-                width: "44px",
-                height: "44px",
+                width: "52px",
+                height: "52px",
                 borderRadius: "50%",
                 background: "linear-gradient(135deg, #FFFF00, #FF0033)",
                 color: "#000",
@@ -66,27 +58,29 @@ export default function Header({
                 justifyContent: "center",
                 fontWeight: 800,
                 fontSize: "0.95rem",
+                border: "2px solid #FFD700",
                 flexShrink: 0,
               }}
             >
               MSGM
             </div>
-            <div style={{ lineHeight: 1.15 }}>
-              <div
-                style={{
-                  fontWeight: 800,
-                  fontSize: "0.95rem",
-                  color: "#1a237e",
-                }}
-              >
-                {schoolName}
-              </div>
-              <div style={{ fontSize: "0.7rem", color: "#666" }}>
-                Logo Placeholder (Nur. to 12th)
-              </div>
+          )}
+          <div style={{ lineHeight: 1.2 }}>
+            <div
+              style={{
+                fontWeight: 800,
+                fontSize: "clamp(0.95rem, 1.6vw, 1.25rem)",
+                color: "#FFD700",
+                letterSpacing: "0.2px",
+              }}
+            >
+              {schoolName}
+            </div>
+            <div style={{ fontSize: "0.7rem", color: "rgba(255,255,255,0.85)" }}>
+              Nur. to 12th • Shivpuri (MP)
             </div>
           </div>
-        )}
+        </div>
       </Link>
 
       <nav className={`${styles.nav} ${isMobileMenuOpen ? styles.navOpen : ""}`}>
