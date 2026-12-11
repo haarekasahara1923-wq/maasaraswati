@@ -76,20 +76,29 @@ export default function Home() {
           <h1
             className={`${styles.heroSchoolName} animate-fade-in-2`}
             style={{
-              display: "flex",
+              display: "inline-flex",
               flexDirection: "column",
               alignItems: "center",
             }}
           >
-            <span style={{ whiteSpace: "nowrap", fontSize: "clamp(2rem, 6vw, 4.2rem)" }}>
+            <span
+              style={{
+                whiteSpace: "nowrap",
+                fontSize: "clamp(2.4rem, 7vw, 5.2rem)",
+                lineHeight: 1.08,
+              }}
+            >
               Maa Saraswati
             </span>
             <span
               style={{
-                fontSize: "clamp(1.1rem, 3vw, 2.1rem)",
-                letterSpacing: "4px",
+                whiteSpace: "nowrap",
+                fontSize: "clamp(1.6rem, 4.6vw, 3.45rem)",
+                letterSpacing: "0.22em",
+                paddingLeft: "0.22em",
                 fontWeight: 600,
-                marginTop: "6px",
+                marginTop: "8px",
+                lineHeight: 1.1,
               }}
             >
               Gyan Mandir

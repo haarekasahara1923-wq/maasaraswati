@@ -99,15 +99,6 @@ export default function AdminSidebar({ logoUrl }: { logoUrl?: string }) {
           ))}
         </nav>
 
-        <a
-          href="https://erp-chi-teal.vercel.app"
-          target="_blank"
-          rel="noopener noreferrer"
-          className={styles.manageSchoolBtn}
-        >
-          🏫 Manage School
-        </a>
-
         <button onClick={handleLogout} className={styles.logoutBtn}>
           🚪 Logout
         </button>
